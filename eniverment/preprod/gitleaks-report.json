@@ -1,0 +1,94 @@
+[
+ {
+  "RuleID": "terraform-admin-password",
+  "Description": "Detect Terraform admin password",
+  "StartLine": 73,
+  "EndLine": 73,
+  "StartColumn": 6,
+  "EndColumn": 38,
+  "Match": "admin_password  = \"satyam@123456\"",
+  "Secret": "satyam@123456",
+  "File": "terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.5465937,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "password"
+  ],
+  "Fingerprint": "terraform.tfvars:terraform-admin-password:73"
+ },
+ {
+  "RuleID": "terraform-admin-password",
+  "Description": "Detect Terraform admin password",
+  "StartLine": 90,
+  "EndLine": 90,
+  "StartColumn": 6,
+  "EndColumn": 38,
+  "Match": "admin_password  = \"satyam@123456\"",
+  "Secret": "satyam@123456",
+  "File": "terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.5465937,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "password"
+  ],
+  "Fingerprint": "terraform.tfvars:terraform-admin-password:90"
+ },
+ {
+  "RuleID": "terraform-admin-username",
+  "Description": "Detect Terraform admin username",
+  "StartLine": 72,
+  "EndLine": 72,
+  "StartColumn": 6,
+  "EndColumn": 31,
+  "Match": "admin_username  = \"Satyam\"",
+  "Secret": "Satyam",
+  "File": "terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 2.251629,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "username"
+  ],
+  "Fingerprint": "terraform.tfvars:terraform-admin-username:72"
+ },
+ {
+  "RuleID": "terraform-admin-username",
+  "Description": "Detect Terraform admin username",
+  "StartLine": 89,
+  "EndLine": 89,
+  "StartColumn": 6,
+  "EndColumn": 31,
+  "Match": "admin_username  = \"Satyam\"",
+  "Secret": "Satyam",
+  "File": "terraform.tfvars",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 2.251629,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [
+   "terraform",
+   "username"
+  ],
+  "Fingerprint": "terraform.tfvars:terraform-admin-username:89"
+ }
+]

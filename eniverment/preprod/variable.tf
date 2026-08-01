@@ -1,0 +1,9 @@
+variable "rgs" {}
+variable "vnets" {}
+variable "subnets" {}
+variable "pips" {}
+variable "vms" {}
+variable "nsgs" {}
+variable "nsg_associations" {}
+variable "bastions" {}
+variable "app_gateways" {}
