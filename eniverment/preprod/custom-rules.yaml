@@ -1,0 +1,4 @@
+rules:
+  - id: hardcoded-terraform-credentials
+    pattern: '(?i)(admin_username|admin_password)\s*=\s*".+"'
+    message: "Found hardcoded admin_username or admin_password in terraform configuration"

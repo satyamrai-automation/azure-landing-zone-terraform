@@ -1,0 +1,57 @@
+title = "Terraform Custom Secret Rules"
+
+[[rules]]
+id = "terraform-admin-password"
+description = "Detect Terraform admin password"
+regex = '''(?i)admin_password\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["terraform","password"]
+
+[[rules]]
+id = "terraform-admin-username"
+description = "Detect Terraform admin username"
+regex = '''(?i)admin_username\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["terraform","username"]
+
+[[rules]]
+id = "terraform-client-secret"
+description = "Detect Azure Client Secret"
+regex = '''(?i)client_secret\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["azure"]
+
+[[rules]]
+id = "terraform-client-id"
+description = "Detect Azure Client ID"
+regex = '''(?i)client_id\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["azure"]
+
+[[rules]]
+id = "terraform-tenant-id"
+description = "Detect Azure Tenant ID"
+regex = '''(?i)tenant_id\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["azure"]
+
+[[rules]]
+id = "terraform-subscription-id"
+description = "Detect Azure Subscription ID"
+regex = '''(?i)subscription_id\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["azure"]
+
+[[rules]]
+id = "terraform-storage-key"
+description = "Detect Storage Account Key"
+regex = '''(?i)storage_account_key\s*=\s*"([^"]+)"'''
+secretGroup = 1
+tags = ["azure"]
+
+[[rules]]
+id = "terraform-access-key"
+description = "Detect Access Key"
+regex = '''(?i)(access_key|secret_key|api_key)\s*=\s*"([^"]+)"'''
+secretGroup = 2
+tags = ["secret"]
