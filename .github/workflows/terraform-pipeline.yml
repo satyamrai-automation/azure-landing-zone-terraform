@@ -1,0 +1,4 @@
+name: Terraform Azure Infrastructure
+
+on:
+  workflow_dispatch: 
