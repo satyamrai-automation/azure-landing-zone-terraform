@@ -2,3 +2,19 @@ name: Terraform Azure Infrastructure
 
 on:
   workflow_dispatch: 
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  terraform-check:
+    name: Terraform Runner Setup
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Verify Terraform Version
+        run: terraform version
